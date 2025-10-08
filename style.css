@@ -1,0 +1,472 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+#bgVideo {
+    z-index: -1;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+
+}
+
+.content {
+    z-index: 1;
+    color: aliceblue;
+    text-align: center;
+    transform: translateY(-50%, -50%);
+    margin-top: 150px;
+    top: 50%;
+    position: relative;
+
+}
+
+.content h1 {
+    font-size: 90px;
+}
+
+.head {
+    letter-spacing: 10px;
+    border-right: 5px;
+    width: 100%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.text {
+    padding: 30px;
+    letter-spacing: 2px;
+    color: rgb(244, 244, 244);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.nav {
+    padding: 30px;
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+}
+
+.nav a {
+    padding: 10px;
+    color: white;
+    background-color: rgb(76, 203, 212);
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.nav a:hover {
+    background-color: rgb(11, 59, 103);
+    transition: 1s ease;
+    transform: scale(1.03)
+}
+
+#snail {
+    z-index: -1;
+    position: fixed;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.writing {
+    z-index: 1;
+    color: aliceblue;
+    top: 50%;
+    position: relative;
+    margin-top: 190px;
+    text-align: center;
+}
+
+.writing h1 {
+    font-size: 120px;
+}
+
+.writing h2 {
+    font-size: 40px;
+}
+
+.up {
+    width: 280px;
+    height: 200px;
+    z-index: -1;
+    margin-top: 0;
+}
+
+#jel {
+    z-index: -1;
+    position: fixed;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.what {
+    z-index: 1;
+    color: aliceblue;
+    transform: translateY(-50%, -50%);
+    top: 50%;
+    position: relative;
+    margin-top: 200px;
+    text-align: center;
+}
+
+.what h1 {
+    font-size: 120px;
+}
+
+.what h2 {
+    font-size: 40px;
+}
+
+.idk {
+    z-index: 1;
+    color: aliceblue;
+    text-align: center;
+    margin-top: 150px;
+    position: relative;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 15px;
+}
+
+.yeah {
+    z-index: 1;
+    color: aliceblue;
+    text-align: center;
+    margin-top: 150px;
+    position: relative;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 15px;
+}
+
+.paper {
+    padding: 50px;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+}
+
+.star {
+    padding: 50px;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+}
+
+.Frame {
+    padding: 15px;
+    width: 350px;
+    height: 350px;
+    border: 5px solid white;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.Frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 1s;
+
+}
+
+.Frame img:hover {
+    transform: scale(1.8);
+}
+
+.abalone {
+    width: 50%;
+    padding-right: 200px;
+    padding-left: 20px;
+}
+
+.section1 {
+    padding-top: 300px;
+    display: flex;
+    padding-left: 150px;
+    justify-content: center;
+    gap: 50px;
+}
+
+#surface {
+    color: aliceblue;
+}
+
+#surface p {
+    font-family: 'Times New Roman', Times, serif;
+    padding-top: 15px;
+}
+
+#surface h1 {
+    font-size: 50px;
+}
+
+
+
+.section2 {
+    padding-top: 300px;
+    display: flex;
+    padding-left: 150px;
+    justify-content: center;
+    gap: 50px;
+}
+
+
+.picture {
+    padding: 15px;
+    width: 350px;
+    height: 350px;
+    border: 5px solid white;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 1s;
+
+}
+
+.picture img:hover {
+    transform: scale(1.8);
+}
+
+.wentletrap {
+    width: 50%;
+    padding-right: 200px;
+    padding-left: 20px;
+}
+
+.photo {
+    padding: 15px;
+    width: 350px;
+    height: 350px;
+    border: 5px solid white;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 1s;
+
+}
+
+.photo img:hover {
+    transform: scale(1.8);
+}
+
+.section3 {
+    padding-top: 300px;
+    display: flex;
+    padding-left: 150px;
+    justify-content: center;
+    gap: 50px;
+}
+
+.venus {
+    width: 50%;
+    padding-right: 200px;
+    padding-left: 20px;
+}
+
+.picturesque {
+    padding: 15px;
+    width: 350px;
+    height: 350px;
+    border: 5px solid white;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.picturesque img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 1s;
+}
+
+.picturesque img:hover {
+    transform: scale(1.8);
+}
+
+.section4 {
+    padding-top: 300px;
+    display: flex;
+    padding-left: 150px;
+    justify-content: center;
+    gap: 50px;
+}
+
+.carrier {
+    width: 50%;
+    padding-right: 200px;
+    padding-left: 20px;
+}
+
+#fish {
+    color: white;
+}
+
+#fish h1 {
+    font-size: 50px;
+}
+
+
+
+#fish p {
+    padding-top: 15px;
+}
+
+.frames {
+    padding: 15px;
+    width: 350px;
+    height: 350px;
+    border: 5px solid white;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.frames img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 1s;
+}
+
+.frames img:hover {
+    transform: scale(1.8);
+}
+
+.section5 {
+    padding-top: 300px;
+    display: flex;
+    padding-left: 150px;
+    justify-content: center;
+    gap: 50px;
+}
+
+.moonjelly {
+    width: 50%;
+    padding-right: 200px;
+    padding-left: 20px;
+}
+
+
+
+.pictures {
+    padding: 15px;
+    width: 350px;
+    height: 350px;
+    border: 5px solid white;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.pictures img {
+   width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 1s;
+}
+
+.pictures img:hover {
+    transform: scale(1.8);
+}
+.section6{
+    padding-top: 300px;
+    display: flex;
+    padding-left: 150px;
+    justify-content: center;
+    gap: 50px;
+}
+.seanettle{
+    width: 50%;
+    padding-right: 200px;
+    padding-left: 20px;
+}
+
+.photos {
+     padding: 15px;
+    width: 350px;
+    height: 350px;
+    border: 5px solid white;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.photos img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 1s;
+}
+
+.photos img:hover {
+    transform: scale(1.8);
+}
+.section7{
+    padding-top: 300px;
+    display: flex;
+    padding-left: 150px;
+    justify-content: center;
+    gap: 50px;
+}
+.cannonball{
+    width: 50%;
+    padding-right: 200px;
+    padding-left: 20px;
+}
+
+.last {
+      padding: 15px;
+    width: 350px;
+    height: 350px;
+    border: 5px solid white;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.last img {
+   width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 1s;
+}
+
+.last img:hover {
+    transform: scale(1.8);
+}
+.section8{
+    padding-top: 300px;
+    display: flex;
+    padding-left: 150px;
+    justify-content: center;
+    gap: 50px;
+}
+.immortal{
+     width: 50%;
+    padding-right: 200px;
+    padding-left: 20px;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 50px;
+}
